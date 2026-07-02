@@ -62,7 +62,7 @@ amazon-hasbro-product-analysis/
 
 ---
 
-## Results
+## Visualizations
 
 The notebook includes five exploratory visualizations covering:
 
@@ -78,4 +78,4 @@ Each visualization is accompanied by observations and business insights.
 
 ## Future Work
 
-Future analysis could include a larger dataset and additional Hasbro product categories to provide a more comprehensive analysis.
+Future work could include collecting a larger dataset and expanding the analysis to additional Hasbro product categories.
